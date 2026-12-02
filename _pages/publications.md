@@ -156,7 +156,13 @@ permalink: /publications/
   <li>
     "ComLLM-PDS-TD3: Large Language Model-Assisted Multi-UAV Trajectory Planning for Reliable Cellular Communications",
     <span class="qz-me">Quanxi Zhou</span>, Yunfei Chen, Danlei Hu, Jiachen Gong, Junru Li, and Manabu Tsukada,
-    <i>IEEE Wireless On-demand Network systems and Services Conference (WONS)</i>.
+    <i>IEEE ICMLCN</i>.
+<span class="tag review">Under Review</span>
+  </li>
+  <li>
+    "EIA-SEC: Improved Actor-Critic Framework for Multi-UAV Collaborative Control in Smart Agriculture",
+    <span class="qz-me">Quanxi Zhou</span>, Wencan Mao, Yilei Liang, Manabu Tsukada, Yunling Liu, Jon Crowcroft,
+<i>IEEE Internet of Things Journal (IOTJ)</i>.
 <span class="tag review">Under Review</span>
   </li>
 </ul>
