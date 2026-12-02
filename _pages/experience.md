@@ -162,6 +162,8 @@ redirect_from:
 
 <h2>📖 External Reviewer</h2>
 <ul class="qz-list">
+  <li><b>2026</b> IEEE Transactions on Mobile Computing </li>
+  <li><b>2026</b> International Conference on Autonomous Agents and Multiagent Systems (AAMAS) </li>
   <li><b>2026</b> Computers and Electrical Engineering </li>
   <li><b>2026</b> CMC-Computers, Materials & Continua </li>
   <li><b>2026</b> Neural Information Processing Systems (NeurIPS)</li>
